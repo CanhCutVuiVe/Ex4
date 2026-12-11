@@ -32,9 +32,10 @@ jobs:
         uses: docker/build-push-action@v5
         with:
           context: .
-          file: Dockerfile
+          file: Dockerfile   
           push: true
           tags: canhcutvuive/it4409-sample:staging
+
 
   deploy:
     name: Deploy to Server
